@@ -1,0 +1,1 @@
+* https://jfrog.com/blog/us-executive-order-on-cybersecurity-what-it-means-for-devops/
